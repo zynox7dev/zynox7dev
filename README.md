@@ -1,10 +1,10 @@
-## Hi, I'm Xylo 👋
+## Hi, I'm Zynox 👋
 
 ### 👤 About Me
 
 * 🔭 Currently working on: **personal projects & communities**
 * 📫 How to reach me: [Discord](https://discord.com/)
-* 🌍 Location: **Portugal** 🇵🇹
+* 🌍 Location: **BR**
 * 🎂 Age: **17y**
 * ⚡ Always building something new
 
