@@ -4,7 +4,7 @@
 
 * 🔭 Currently working on: **personal projects & communities**
 * 📫 How to reach me: [Discord](https://discord.com/)
-* 🌍 Location: **BR**
+* 🌍 Location: **PT**
 * 🎂 Age: **17y**
 * ⚡ Always building something new
 
