@@ -1,4 +1,4 @@
-## Hi, I'm Zynox 👋
+## Hi, I'm Denver 👋
 
 ### 👤 About Me
 
